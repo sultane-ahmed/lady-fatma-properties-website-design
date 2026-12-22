@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), 'Inter', system-ui, sans-serif;
+  --font-heading: var(--font-manrope), 'Manrope', system-ui, sans-serif;
+
+  --color-navy: var(--navy);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-forest: var(--forest);
+  --color-gold: var(--gold);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  color-scheme: light;
+  /* Brand: Deep Navy #10243A, Forest #174D3A, Gold #C9A45C, Off White #F7F7F3, White, Charcoal #252A30 */
+  --navy: #10243a;
+  --navy-foreground: #f7f7f3;
+  --forest: #174d3a;
+  --gold: #c9a45c;
+
+  --background: #f7f7f3;
+  --foreground: #252a30;
+  --card: #ffffff;
+  --card-foreground: #252a30;
+  --popover: #ffffff;
+  --popover-foreground: #252a30;
+  --primary: #10243a;
+  --primary-foreground: #f7f7f3;
+  --secondary: #174d3a;
+  --secondary-foreground: #f7f7f3;
+  --muted: #ecece6;
+  --muted-foreground: #5b6169;
+  --accent: #c9a45c;
+  --accent-foreground: #10243a;
+  --destructive: #b3261e;
+  --border: #dcdcd4;
+  --input: #cfcfc6;
+  --ring: #c9a45c;
+  --radius: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
