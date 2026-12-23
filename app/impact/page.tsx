@@ -37,7 +37,7 @@ export default function ImpactPage() {
         eyebrow="Our Impact"
         title="Creating Sustainable Change."
         description="Every project is shaped with local leaders and delivered with honesty, so contributions reach their intended beneficiaries."
-        image="/images/community-water-station.jpg"
+        image="/images/humanitarian-community.jpg"
       />
       <section className="bg-background py-24 lg:py-32">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">

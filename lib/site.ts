@@ -123,7 +123,8 @@ export const services: Service[] = [
       'Community assistance',
       'Charitable initiatives',
     ],
-    image: '/images/water-pouring-joy.jpg',
+    image: '/images/humanitarian-community.jpg',
+    innerImages: ['/images/humanitarian-community.jpg', '/images/water-pouring-joy.jpg'],
     icon: Users,
   },
   {
@@ -197,7 +198,7 @@ export const projects: Project[] = [
     cover: '/images/water-pouring-joy.jpg',
     gallery: [
       '/images/water-pouring-joy.jpg',
-      '/images/community-water-station.jpg',
+      '/images/humanitarian-community.jpg',
       '/images/well-337-equipment.jpg',
     ],
   },
@@ -259,11 +260,12 @@ export const projects: Project[] = [
     summary: 'Support for orphans, families, and communities in need.',
     description:
       'Working with local leaders to identify genuine needs, we support orphans and vulnerable families and organize Qurbani and other charitable activities.',
-    cover: '/images/shadirvan-groundbreaking.jpg',
+    cover: '/images/humanitarian-community.jpg',
+    innerCover: '/images/water-pouring-joy.jpg',
     gallery: [
-      '/images/shadirvan-groundbreaking.jpg',
+      '/images/humanitarian-community.jpg',
       '/images/water-pouring-joy.jpg',
-      '/images/community-water-station.jpg',
+      '/images/shadirvan-groundbreaking.jpg',
       '/images/qurbani-program.jpg',
     ],
   },

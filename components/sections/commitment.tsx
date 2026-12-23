@@ -7,12 +7,11 @@ export function Commitment() {
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:px-8">
         <Reveal className="relative aspect-[5/4] overflow-hidden">
           <Image
-            src="/images/community-water-station.jpg"
-            alt="Community members gathered at a completed Lady Fatma Properties water station in Malindi, Kenya"
+            src="/images/humanitarian-community.jpg"
+            alt="Community members celebrating together at a completed Lady Fatma Properties water station in Malindi, Kenya"
             fill
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover"
-            style={{ objectPosition: '50% 65%' }}
+            className="object-cover object-center"
           />
         </Reveal>
         <div className="flex flex-col gap-8">
