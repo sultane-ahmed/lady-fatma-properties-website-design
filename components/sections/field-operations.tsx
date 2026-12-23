@@ -38,8 +38,8 @@ export function FieldOperations() {
         <div className="grid grid-cols-2 gap-4 lg:col-span-7">
           <Reveal className="relative col-span-2 aspect-[16/10] overflow-hidden">
             <Image
-              src="/images/rig-detail.png"
-              alt="Technician guiding drill pipe into the borehole rig"
+              src="/images/well-346-drilling.jpg"
+              alt="Blue borehole drilling rig and crew operating on site in Kenya"
               fill
               sizes="(min-width: 1024px) 58vw, 100vw"
               className="object-cover"
@@ -47,8 +47,8 @@ export function FieldOperations() {
           </Reveal>
           <Reveal delay={0.1} className="relative aspect-square overflow-hidden">
             <Image
-              src="/images/water-flowing.png"
-              alt="Water flowing from a newly drilled borehole"
+              src="/images/well-350-drilling.jpg"
+              alt="Technician working inside borehole drilling rig frame on site"
               fill
               sizes="(min-width: 1024px) 29vw, 50vw"
               className="object-cover"

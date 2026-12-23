@@ -44,8 +44,8 @@ export function Intro({ showCta = true }: { showCta?: boolean }) {
         <Reveal delay={0.15} className="relative lg:col-span-6">
           <div className="relative aspect-[4/5] w-full overflow-hidden">
             <Image
-              src="/images/team-site.png"
-              alt="Lady Fatma Properties engineers reviewing plans on a construction site"
+              src="/images/well-352-rig.jpg"
+              alt="Lady Fatma Properties technician servicing a borehole drilling rig beside a building under construction"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover"

@@ -19,7 +19,7 @@ export default function ServicesPage() {
         eyebrow="Our Services"
         title="Solutions That Build Communities."
         description="Six areas of work, one commitment: professional delivery that creates lasting, positive change."
-        image="/images/construction.png"
+        image="/images/well-352-site.jpg"
       />
 
       <div className="bg-background">
@@ -39,7 +39,7 @@ export default function ServicesPage() {
                     alt={s.title}
                     fill
                     sizes="(min-width: 1024px) 50vw, 100vw"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                   <span className="absolute left-0 top-0 bg-navy px-5 py-4 font-heading text-lg font-bold text-gold">
                     {s.number}

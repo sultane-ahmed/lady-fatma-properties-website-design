@@ -17,7 +17,7 @@ export default function ProjectsPage() {
         eyebrow="Our Projects"
         title="Projects That Make a Difference."
         description="From borehole drilling to community programmes, explore the work our teams deliver on the ground."
-        image="/images/water-flowing.png"
+        image="/images/water-pouring-joy.jpg"
       />
       <ProjectsGallery />
       <FieldOperations />

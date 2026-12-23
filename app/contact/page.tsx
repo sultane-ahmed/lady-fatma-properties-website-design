@@ -15,7 +15,7 @@ export default function ContactPage() {
         eyebrow="Contact"
         title="Let's Build Something Meaningful Together."
         description="Reach our team by phone, WhatsApp, or email — or send your project details using the form below."
-        image="/images/water-well.png"
+        image="/images/well-337-equipment.jpg"
       />
       <ContactSection />
     </>

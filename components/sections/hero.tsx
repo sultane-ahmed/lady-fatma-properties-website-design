@@ -12,10 +12,10 @@ export function Hero() {
     reduce
       ? {}
       : {
-          initial: { opacity: 0, y: 32 },
-          animate: { opacity: 1, y: 0 },
-          transition: { duration: 0.9, delay, ease: [0.22, 1, 0.36, 1] as const },
-        }
+        initial: { opacity: 0, y: 32 },
+        animate: { opacity: 1, y: 0 },
+        transition: { duration: 0.9, delay, ease: [0.22, 1, 0.36, 1] as const },
+      }
 
   return (
     <section className="relative isolate flex min-h-svh flex-col justify-end overflow-hidden bg-navy">
@@ -26,8 +26,8 @@ export function Hero() {
         transition={{ duration: 2.4, ease: 'easeOut' }}
       >
         <Image
-          src="/images/hero-drilling.png"
-          alt="Lady Fatma Properties drilling crew operating a borehole rig on site in coastal Kenya"
+          src="/images/Hero.jpeg"
+          alt="Lady Fatma Properties drilling crew operating a borehole rig in Malindi, Kenya"
           fill
           priority
           sizes="100vw"

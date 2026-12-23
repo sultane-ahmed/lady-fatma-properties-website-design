@@ -56,7 +56,7 @@ export const services: Service[] = [
       'Solar-powered water systems',
       'Electric water supply systems',
     ],
-    image: '/images/water-well.png',
+    image: '/images/well-350-drilling.jpg',
     icon: Droplets,
   },
   {
@@ -72,7 +72,7 @@ export const services: Service[] = [
       'Madrasa development',
       'Essential community facilities',
     ],
-    image: '/images/mosque.png',
+    image: '/images/shadirvan-children.jpg',
     icon: Landmark,
   },
   {
@@ -88,7 +88,7 @@ export const services: Service[] = [
       'Ramadan food programs',
       'Iftar and Sadaqah distributions',
     ],
-    image: '/images/food-distribution.png',
+    image: '/images/community-water-station.jpg',
     icon: Wheat,
   },
   {
@@ -104,7 +104,7 @@ export const services: Service[] = [
       'Eid al-Adha initiatives',
       'Meat distribution programs',
     ],
-    image: '/images/qurbani.png',
+    image: '/images/qurbani-program.jpg',
     icon: HandHeart,
   },
   {
@@ -120,7 +120,7 @@ export const services: Service[] = [
       'Community assistance',
       'Charitable initiatives',
     ],
-    image: '/images/community.png',
+    image: '/images/water-pouring-joy.jpg',
     icon: Users,
   },
   {
@@ -137,7 +137,7 @@ export const services: Service[] = [
       'Design-build',
       'Preconstruction planning',
     ],
-    image: '/images/construction.png',
+    image: '/images/well-352-site.jpg',
     icon: HardHat,
   },
 ]
@@ -173,8 +173,14 @@ export const projects: Project[] = [
     summary: 'Machine drilling underway with our borehole rig system.',
     description:
       'Our drilling teams operate machine borehole systems to reach reliable groundwater. Each site is surveyed, drilled, cased, and tested before the water system is installed.',
-    cover: '/images/hero-drilling.png',
-    gallery: ['/images/hero-drilling.png', '/images/rig-detail.png', '/images/water-flowing.png'],
+    cover: '/images/well-346-drilling.jpg',
+    gallery: [
+      '/images/well-346-drilling.jpg',
+      '/images/well-337-drilling.jpg',
+      '/images/well-350-drilling.jpg',
+      '/images/well-346-rig-check.jpg',
+      '/images/well-352-rig.jpg',
+    ],
   },
   {
     slug: 'community-water-supply',
@@ -184,8 +190,12 @@ export const projects: Project[] = [
     summary: 'Boreholes producing water for the surrounding community.',
     description:
       'Completed boreholes fitted with tanks, taps, and pumping systems so families can collect clean water close to home.',
-    cover: '/images/water-well.png',
-    gallery: ['/images/water-well.png', '/images/water-flowing.png'],
+    cover: '/images/water-pouring-joy.jpg',
+    gallery: [
+      '/images/water-pouring-joy.jpg',
+      '/images/community-water-station.jpg',
+      '/images/well-337-equipment.jpg',
+    ],
   },
   {
     slug: 'completed-borehole-installations',
@@ -195,8 +205,13 @@ export const projects: Project[] = [
     summary: 'Finished installations handed over and in daily use.',
     description:
       'Completed borehole installations, including casing, pump fitting, and the surface works needed for safe, everyday use.',
-    cover: '/images/water-flowing.png',
-    gallery: ['/images/water-flowing.png', '/images/rig-detail.png', '/images/water-well.png'],
+    cover: '/images/well-346-pump.jpg',
+    gallery: [
+      '/images/well-346-pump.jpg',
+      '/images/well-346-wiring.jpg',
+      '/images/well-337-equipment.jpg',
+      '/images/well-352-site.jpg',
+    ],
   },
   {
     slug: 'mosque-madrasa-development',
@@ -206,8 +221,8 @@ export const projects: Project[] = [
     summary: 'Places of worship and learning for Muslim communities.',
     description:
       'Supporting mosque construction and madrasa development with the essential facilities communities need to gather, pray, and learn.',
-    cover: '/images/mosque.png',
-    gallery: ['/images/mosque.png', '/images/madrasa.png'],
+    cover: '/images/shadirvan-children.jpg',
+    gallery: ['/images/shadirvan-children.jpg', '/images/shadirvan-groundbreaking.jpg'],
   },
   {
     slug: 'food-distribution-programs',
@@ -217,8 +232,8 @@ export const projects: Project[] = [
     summary: 'Meals and food packages for vulnerable families.',
     description:
       'Our food programme prepares and distributes meals and food packages, including Ramadan, Iftar, and Sadaqah distributions.',
-    cover: '/images/food-distribution.png',
-    gallery: ['/images/food-distribution.png', '/images/community.png'],
+    cover: '/images/qurbani-program.jpg',
+    gallery: ['/images/qurbani-program.jpg', '/images/community-water-station.jpg'],
   },
   {
     slug: 'community-humanitarian-initiatives',
@@ -228,8 +243,13 @@ export const projects: Project[] = [
     summary: 'Support for orphans, families, and communities in need.',
     description:
       'Working with local leaders to identify genuine needs, we support orphans and vulnerable families and organize Qurbani and other charitable activities.',
-    cover: '/images/community.png',
-    gallery: ['/images/community.png', '/images/qurbani.png', '/images/food-distribution.png'],
+    cover: '/images/shadirvan-groundbreaking.jpg',
+    gallery: [
+      '/images/shadirvan-groundbreaking.jpg',
+      '/images/water-pouring-joy.jpg',
+      '/images/community-water-station.jpg',
+      '/images/qurbani-program.jpg',
+    ],
   },
 ]
 

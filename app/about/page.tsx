@@ -19,7 +19,7 @@ export default function AboutPage() {
         eyebrow="About Us"
         title="Professional. Client-Focused. Community-Driven."
         description="We deliver construction, water infrastructure, and humanitarian projects with honesty, transparency, and a commitment to quality in every detail."
-        image="/images/team-site.png"
+        image="/images/well-346-rig-check.jpg"
       />
       <Intro showCta={false} />
       <MissionVision />

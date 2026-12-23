@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Lady Fatma Properties',
     description: 'Serving Humanity. Building Hope. Creating Lasting Impact.',
-    images: ['/images/hero-drilling.png'],
+    images: ['/images/well-337-drilling.jpg'],
     locale: 'en_KE',
     type: 'website',
   },

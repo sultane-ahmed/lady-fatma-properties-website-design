@@ -37,7 +37,7 @@ export function ServicesGrid() {
                         alt=""
                         fill
                         sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                        className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
                       />
                       <div className="absolute inset-0 bg-navy/20 transition-colors group-hover:bg-navy/0" />
                       <span className="absolute left-0 top-0 bg-navy px-4 py-3 font-heading text-sm font-bold text-gold">

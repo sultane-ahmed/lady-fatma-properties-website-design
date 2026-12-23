@@ -43,7 +43,7 @@ function ProjectDialog({ project, onClose }: { project: Project | null; onClose:
               alt={`${project.title} — photo ${index + 1} of ${count}`}
               fill
               sizes="(min-width: 1024px) 660px, 100vw"
-              className="object-cover"
+              className="object-contain"
             />
             {count > 1 && (
               <div className="absolute bottom-4 left-4 flex gap-2">
@@ -166,7 +166,7 @@ export function ProjectsGallery({ withFilters = true, limit }: { withFilters?: b
                     alt=""
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/40 to-transparent" />
                   <div className="relative flex h-full min-h-80 flex-col justify-end gap-3 p-6">
