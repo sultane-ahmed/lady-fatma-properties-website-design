@@ -108,6 +108,12 @@ export const services: Service[] = [
       'Meat distribution programs',
     ],
     image: '/images/qurbani-program.jpg',
+    innerImages: [
+      '/images/qurbani-program.jpg',
+      '/images/qurbani-2.jpg',
+      '/images/qurbani-3.jpg',
+      '/images/qurbani-4.jpg',
+    ],
     icon: HandHeart,
   },
   {
@@ -250,6 +256,9 @@ export const projects: Project[] = [
       '/images/food-distribution-1.jpg',
       '/images/food-distribution-2.jpg',
       '/images/qurbani-program.jpg',
+      '/images/qurbani-2.jpg',
+      '/images/qurbani-3.jpg',
+      '/images/qurbani-4.jpg',
     ],
   },
   {

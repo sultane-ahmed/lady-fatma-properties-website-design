@@ -34,7 +34,26 @@ export default function ServicesPage() {
             >
               <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:gap-20 lg:px-8">
                 <Reveal className={cn('relative', i % 2 === 1 && 'lg:order-2')}>
-                  {s.innerImages && s.innerImages.length >= 2 ? (
+                  {s.innerImages && s.innerImages.length > 2 ? (
+                    <div className="grid grid-cols-2 gap-3">
+                      {s.innerImages.map((img, idx) => (
+                        <div key={img} className="relative aspect-[4/3] overflow-hidden bg-navy">
+                          <Image
+                            src={img}
+                            alt={`${s.title} — photo ${idx + 1}`}
+                            fill
+                            sizes="(min-width: 1024px) 25vw, 50vw"
+                            className="object-cover object-top"
+                          />
+                          {idx === 0 && (
+                            <span className="absolute left-0 top-0 bg-navy px-4 py-3 font-heading text-base font-bold text-gold">
+                              {s.number}
+                            </span>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  ) : s.innerImages && s.innerImages.length === 2 ? (
                     <div className="flex flex-col gap-4">
                       <div className="relative aspect-[3/2] overflow-hidden bg-navy">
                         <Image
