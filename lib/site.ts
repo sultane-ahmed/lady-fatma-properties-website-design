@@ -38,6 +38,7 @@ export type Service = {
   details: string
   items: string[]
   image: string
+  innerImages?: string[]
   icon: LucideIcon
 }
 
@@ -72,7 +73,8 @@ export const services: Service[] = [
       'Madrasa development',
       'Essential community facilities',
     ],
-    image: '/images/shadirvan-children.jpg',
+    image: '/images/mosque-1.jpg',
+    innerImages: ['/images/mosque-2.jpg', '/images/mosque-3.jpg'],
     icon: Landmark,
   },
   {
@@ -161,6 +163,7 @@ export type Project = {
   summary: string
   description: string
   cover: string
+  innerCover?: string
   gallery: string[]
 }
 
@@ -221,8 +224,15 @@ export const projects: Project[] = [
     summary: 'Places of worship and learning for Muslim communities.',
     description:
       'Supporting mosque construction and madrasa development with the essential facilities communities need to gather, pray, and learn.',
-    cover: '/images/shadirvan-children.jpg',
-    gallery: ['/images/shadirvan-children.jpg', '/images/shadirvan-groundbreaking.jpg'],
+    cover: '/images/mosque-1.jpg',
+    innerCover: '/images/mosque-2.jpg',
+    gallery: [
+      '/images/mosque-2.jpg',
+      '/images/mosque-3.jpg',
+      '/images/mosque-1.jpg',
+      '/images/shadirvan-children.jpg',
+      '/images/shadirvan-groundbreaking.jpg',
+    ],
   },
   {
     slug: 'food-distribution-programs',

@@ -21,7 +21,7 @@ const pillars = [
   {
     title: 'Faith & Learning',
     text: 'Mosques and madrasas give communities places to gather, pray, and educate the next generation.',
-    image: '/images/shadirvan-children.jpg',
+    image: '/images/mosque-3.jpg',
   },
   {
     title: 'Food Security',

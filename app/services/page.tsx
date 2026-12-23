@@ -33,17 +33,45 @@ export default function ServicesPage() {
               className={cn('scroll-mt-20 py-20 lg:py-28', i % 2 === 1 && 'bg-card')}
             >
               <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:gap-20 lg:px-8">
-                <Reveal className={cn('relative aspect-[4/3] overflow-hidden', i % 2 === 1 && 'lg:order-2')}>
-                  <Image
-                    src={s.image}
-                    alt={s.title}
-                    fill
-                    sizes="(min-width: 1024px) 50vw, 100vw"
-                    className="object-cover object-top"
-                  />
-                  <span className="absolute left-0 top-0 bg-navy px-5 py-4 font-heading text-lg font-bold text-gold">
-                    {s.number}
-                  </span>
+                <Reveal className={cn('relative', i % 2 === 1 && 'lg:order-2')}>
+                  {s.innerImages && s.innerImages.length >= 2 ? (
+                    <div className="flex flex-col gap-4">
+                      <div className="relative aspect-[3/2] overflow-hidden bg-navy">
+                        <Image
+                          src={s.innerImages[0]}
+                          alt={`${s.title} — exterior view`}
+                          fill
+                          sizes="(min-width: 1024px) 50vw, 100vw"
+                          className="object-cover"
+                        />
+                        <span className="absolute left-0 top-0 bg-navy px-5 py-4 font-heading text-lg font-bold text-gold">
+                          {s.number}
+                        </span>
+                      </div>
+                      <div className="relative aspect-[4/3] overflow-hidden bg-navy">
+                        <Image
+                          src={s.innerImages[1]}
+                          alt={`${s.title} — interior view`}
+                          fill
+                          sizes="(min-width: 1024px) 50vw, 100vw"
+                          className="object-cover object-center"
+                        />
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="relative aspect-[4/3] overflow-hidden">
+                      <Image
+                        src={s.image}
+                        alt={s.title}
+                        fill
+                        sizes="(min-width: 1024px) 50vw, 100vw"
+                        className="object-cover object-top"
+                      />
+                      <span className="absolute left-0 top-0 bg-navy px-5 py-4 font-heading text-lg font-bold text-gold">
+                        {s.number}
+                      </span>
+                    </div>
+                  )}
                 </Reveal>
                 <Reveal delay={0.1} className="flex flex-col gap-6">
                   <Icon className="size-8 text-forest" aria-hidden="true" />

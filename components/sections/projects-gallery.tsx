@@ -162,7 +162,7 @@ export function ProjectsGallery({ withFilters = true, limit }: { withFilters?: b
                   className="group relative block h-full min-h-80 w-full overflow-hidden bg-navy text-left"
                 >
                   <Image
-                    src={p.cover}
+                    src={withFilters && p.innerCover ? p.innerCover : p.cover}
                     alt=""
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
