@@ -26,7 +26,7 @@ const pillars = [
   {
     title: 'Food Security',
     text: 'Feeding programmes, Ramadan distributions, and Qurbani reach families when they need it most.',
-    image: '/images/qurbani-program.jpg',
+    image: '/images/food-distribution-2.jpg',
   },
 ]
 

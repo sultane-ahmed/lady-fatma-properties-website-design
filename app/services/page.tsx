@@ -39,10 +39,10 @@ export default function ServicesPage() {
                       <div className="relative aspect-[3/2] overflow-hidden bg-navy">
                         <Image
                           src={s.innerImages[0]}
-                          alt={`${s.title} — exterior view`}
+                          alt={`${s.title} — featured photo`}
                           fill
                           sizes="(min-width: 1024px) 50vw, 100vw"
-                          className="object-cover"
+                          className="object-cover object-top"
                         />
                         <span className="absolute left-0 top-0 bg-navy px-5 py-4 font-heading text-lg font-bold text-gold">
                           {s.number}
@@ -51,7 +51,7 @@ export default function ServicesPage() {
                       <div className="relative aspect-[4/3] overflow-hidden bg-navy">
                         <Image
                           src={s.innerImages[1]}
-                          alt={`${s.title} — interior view`}
+                          alt={`${s.title} — community photo`}
                           fill
                           sizes="(min-width: 1024px) 50vw, 100vw"
                           className="object-cover object-center"

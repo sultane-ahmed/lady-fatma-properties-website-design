@@ -90,7 +90,8 @@ export const services: Service[] = [
       'Ramadan food programs',
       'Iftar and Sadaqah distributions',
     ],
-    image: '/images/community-water-station.jpg',
+    image: '/images/food-distribution-1.jpg',
+    innerImages: ['/images/food-distribution-1.jpg', '/images/food-distribution-2.jpg'],
     icon: Wheat,
   },
   {
@@ -242,8 +243,13 @@ export const projects: Project[] = [
     summary: 'Meals and food packages for vulnerable families.',
     description:
       'Our food programme prepares and distributes meals and food packages, including Ramadan, Iftar, and Sadaqah distributions.',
-    cover: '/images/qurbani-program.jpg',
-    gallery: ['/images/qurbani-program.jpg', '/images/community-water-station.jpg'],
+    cover: '/images/food-distribution-1.jpg',
+    innerCover: '/images/food-distribution-2.jpg',
+    gallery: [
+      '/images/food-distribution-1.jpg',
+      '/images/food-distribution-2.jpg',
+      '/images/qurbani-program.jpg',
+    ],
   },
   {
     slug: 'community-humanitarian-initiatives',
