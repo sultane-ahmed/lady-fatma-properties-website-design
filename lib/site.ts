@@ -91,7 +91,11 @@ export const services: Service[] = [
       'Iftar and Sadaqah distributions',
     ],
     image: '/images/food-distribution-1.jpg',
-    innerImages: ['/images/food-distribution-1.jpg', '/images/food-distribution-2.jpg'],
+    innerImages: [
+      '/images/food-distribution-1.jpg',
+      '/images/food-distribution-2.jpg',
+      '/images/food-distribution-3.jpg',
+    ],
     icon: Wheat,
   },
   {
@@ -255,6 +259,7 @@ export const projects: Project[] = [
     gallery: [
       '/images/food-distribution-1.jpg',
       '/images/food-distribution-2.jpg',
+      '/images/food-distribution-3.jpg',
       '/images/qurbani-program.jpg',
       '/images/qurbani-2.jpg',
       '/images/qurbani-3.jpg',
